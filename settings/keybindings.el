@@ -14,6 +14,8 @@
 (global-set-key (kbd "C-c C-n") 'next-buffer)
 (global-set-key (kbd "C-c C-p") 'previous-buffer)
 
+(global-set-key (kbd "C-z") 'undo)
+
 (defun my/page-down-centered ()
   (interactive)
   (forward-line (/ (window-body-height) 2))

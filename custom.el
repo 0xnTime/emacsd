@@ -5,7 +5,13 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("cf2c76bc101ffb5a5a19c809645d017cc87068708b5c78ce3981031030983652"
+   '("f7f98d620ddcbd718f95b7400f7dd0e505150718913cfa95fffb37cbffaab063"
+     "62b3f11cf9bcf2f56be51c3ec91e6feb1e7e380967ea4df9434aab589ca41396"
+     "7fea145741b3ca719ae45e6533ad1f49b2a43bf199d9afaee5b6135fd9e6f9b8"
+     "f863baf112b043a1d9924abe387c96639af2fa74c4f681766cf0909f0ae51fa4"
+     "b0a091d11d140cc44c127d761ef9f8cc798f8a96c9030e3b1deae029c634011a"
+     "d8f6e4b4a3aed9fba6c80410b386624b0546e871e98c53899b2b15160d8e1877"
+     "cf2c76bc101ffb5a5a19c809645d017cc87068708b5c78ce3981031030983652"
      "bc8fce30f77ce1cd8eb56430b85c30abee13ba99c00320159b0cbe98a0b6a1b3"
      "451625b87b9705a5dd7ebf2e4c8adf3c49c8dc9643d83de10dafc4cd1d27239c"
      "01a9797244146bbae39b18ef37e6f2ca5bebded90d9fe3a2f342a9e863aaa4fd"
@@ -34,10 +40,10 @@
      "75cb4262913dc328a0c56355094866c4c8f2ffc274931e953a61a6129956fbd4" default))
  '(eglot-ignored-server-capabilities '(:inlayHintProvider))
  '(package-selected-packages
-   '(auto-sudoedit avy cape corfu dashboard ef-themes elcord expand-region
-                   flx-ido gruber-darker-theme ido-completing-read+ magit
-                   multiple-cursors rust-mode smex
-                   tree-sitter tree-sitter-langs vterm)))
+   '(auto-sudoedit avy cape consult corfu dashboard ef-themes elcord expand-region
+                   flx-ido gruber-darker-theme ido-completing-read+ llama magit
+                   multiple-cursors orderless rust-mode smex tree-sitter
+                   tree-sitter-langs vertico vterm)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
