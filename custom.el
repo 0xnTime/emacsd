@@ -5,7 +5,9 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("f7f98d620ddcbd718f95b7400f7dd0e505150718913cfa95fffb37cbffaab063"
+   '("2b0fcc7cc9be4c09ec5c75405260a85e41691abb1ee28d29fcd5521e4fca575b"
+     "955c95aeaf2fd7d33ba8809334080762db4e93987d207b2456d0af910147aa60"
+     "f7f98d620ddcbd718f95b7400f7dd0e505150718913cfa95fffb37cbffaab063"
      "62b3f11cf9bcf2f56be51c3ec91e6feb1e7e380967ea4df9434aab589ca41396"
      "7fea145741b3ca719ae45e6533ad1f49b2a43bf199d9afaee5b6135fd9e6f9b8"
      "f863baf112b043a1d9924abe387c96639af2fa74c4f681766cf0909f0ae51fa4"
@@ -41,9 +43,10 @@
  '(eglot-ignored-server-capabilities '(:inlayHintProvider))
  '(package-selected-packages
    '(auto-sudoedit avy cape consult corfu dashboard ef-themes elcord expand-region
-                   flx-ido gruber-darker-theme ido-completing-read+ llama magit
-                   multiple-cursors orderless rust-mode smex tree-sitter
-                   tree-sitter-langs vertico vterm)))
+                   flx-ido ghostel ghostel-project gruber-darker-theme
+                   ido-completing-read+ llama magit multiple-cursors orderless
+                   rust-mode smex solarized-theme tree-sitter tree-sitter-langs
+                   vertico vterm)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

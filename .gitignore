@@ -17,5 +17,7 @@ smex-items
 tramp
 projects
 transient
+projects.eld
+recentf.eld
 # Compiled tree-sitter grammars
 tree-sitter/

@@ -1,6 +1,4 @@
 ;; -*- lexical-binding: t; -*-
-;; Start every frame maximized (honored by GNOME / most window managers).
-(add-to-list 'default-frame-alist '(fullscreen . maximized))
 
 ;; Auto refresh buffers
 (use-package autorevert
