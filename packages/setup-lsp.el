@@ -4,9 +4,8 @@
 (use-package eglot
   :ensure nil  ;; built-in
   :hook ((rust-mode          . eglot-ensure)
-         (typescript-ts-mode . eglot-ensure)
-         (tsx-ts-mode        . eglot-ensure)
          (c-mode             . eglot-ensure)
+         (python-mode        . eglot-ensure)
          (c++-mode           . eglot-ensure))
   :bind (:map eglot-mode-map
               ;; Navigation

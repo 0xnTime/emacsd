@@ -24,13 +24,13 @@
 
 ;; (split-window-horizontally)
 ;; trying the default theme
-;; (load-theme 'default-black)
+(load-theme 'modus-operandi)
 
 ; Smooth scroll
 (setq scroll-step 3)
 
 ;; Good font
-(set-face-attribute 'default nil :font "Liberation Mono 14")
+(set-face-attribute 'default nil :font "DejaVu Sans Mono-14")
 
 ;; Don't beep. Just blink the modeline on errors.
 (setq ring-bell-function (lambda ()

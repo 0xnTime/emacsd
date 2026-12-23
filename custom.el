@@ -5,7 +5,13 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("2b0fcc7cc9be4c09ec5c75405260a85e41691abb1ee28d29fcd5521e4fca575b"
+   '("53d41511669f53b455bf2a9f302c2fd14063b6d3a1df399a5d14891b415b6e7d"
+     "2bbabbd02c3eb1fc671b1daa3476ed526a01c0dd4e664eb46c9038d21cbef213"
+     "7a2b0d414e9316b153b0d8d6465caf6806b64d44ce5e953721f716cb04bc78a1"
+     "e48f64a2b4f5611bb759e99c70446f5de8559535b4482f8e8c50662953ac360b"
+     "d04e199bd877dc35d323b3be2784e6d27b4865bcb54fe5ca0b1dcf796c6471e3"
+     "09276f492e8e604d9a0821ef82f27ce58b831f90f49f986b4d93a006c12dbcdb"
+     "2b0fcc7cc9be4c09ec5c75405260a85e41691abb1ee28d29fcd5521e4fca575b"
      "955c95aeaf2fd7d33ba8809334080762db4e93987d207b2456d0af910147aa60"
      "f7f98d620ddcbd718f95b7400f7dd0e505150718913cfa95fffb37cbffaab063"
      "62b3f11cf9bcf2f56be51c3ec91e6feb1e7e380967ea4df9434aab589ca41396"
@@ -43,10 +49,9 @@
  '(eglot-ignored-server-capabilities '(:inlayHintProvider))
  '(package-selected-packages
    '(auto-sudoedit avy cape consult corfu dashboard ef-themes elcord expand-region
-                   flx-ido ghostel ghostel-project gruber-darker-theme
-                   ido-completing-read+ llama magit multiple-cursors orderless
-                   rust-mode smex solarized-theme tree-sitter tree-sitter-langs
-                   vertico vterm)))
+                   flx-ido ghostel ghostel-project ido-completing-read+ llama
+                   magit moe-theme multiple-cursors orderless rust-mode smex
+                   tree-sitter tree-sitter-langs vertico vterm)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

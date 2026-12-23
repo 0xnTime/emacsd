@@ -5,9 +5,13 @@
   :ensure t
   :bind ("C-=" . er/expand-region))
 
-(global-set-key (kbd "C-,") 'duplicate-dwim)
+;; some good keybindings from 4coder
+(global-set-key (kbd "M-m") 'compile)
+(global-set-key (kbd "<f5>") 'recompile)
+(global-set-key (kbd "C-,") 'other-window)
 
 (global-set-key (kbd "C-c c c") 'compile)
+(global-set-key (kbd "C-.") 'duplicate-dwim)
 
 (global-set-key (kbd "C-c C-q") 'kill-current-buffer)
 
