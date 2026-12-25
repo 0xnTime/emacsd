@@ -1,4 +1,6 @@
 ;; -*- lexical-binding: t; -*-
+;; why did I removed this lol
+(add-to-list 'default-frame-alist '(fullscreen . maximized))
 
 ;; Auto refresh buffers
 (use-package autorevert

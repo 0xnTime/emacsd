@@ -5,7 +5,12 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("53d41511669f53b455bf2a9f302c2fd14063b6d3a1df399a5d14891b415b6e7d"
+   '("f3a15bea1ae78306439059ecb9c6eae008a6e85ae8ee802c9eed532bc0137b32"
+     "46e398e448006d08bdc81c26050b2967b0c298039f51f79c937b01b9281c8d06"
+     "5123e4f4d4f52c4c452bbec754fdb2131febf5a8fc881f233094651cb59cc048"
+     "70f0a8d518d8be3c1741c5c388a934134b76d79194cf2bb4c43558dfce9969f8"
+     "8ca212d6ef076ad444f44bf6e57a9841930cbeb0c3f7d7525a21e20a57a3d7f6"
+     "53d41511669f53b455bf2a9f302c2fd14063b6d3a1df399a5d14891b415b6e7d"
      "2bbabbd02c3eb1fc671b1daa3476ed526a01c0dd4e664eb46c9038d21cbef213"
      "7a2b0d414e9316b153b0d8d6465caf6806b64d44ce5e953721f716cb04bc78a1"
      "e48f64a2b4f5611bb759e99c70446f5de8559535b4482f8e8c50662953ac360b"
@@ -49,9 +54,10 @@
  '(eglot-ignored-server-capabilities '(:inlayHintProvider))
  '(package-selected-packages
    '(auto-sudoedit avy cape consult corfu dashboard ef-themes elcord expand-region
-                   flx-ido ghostel ghostel-project ido-completing-read+ llama
-                   magit moe-theme multiple-cursors orderless rust-mode smex
-                   tree-sitter tree-sitter-langs vertico vterm)))
+                   flx-ido ghostel ghostel-project gruvbox-theme
+                   ido-completing-read+ llama magit moe-theme multiple-cursors
+                   orderless rust-mode smex tree-sitter tree-sitter-langs
+                   vertico vterm)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
