@@ -1,8 +1,9 @@
 ;; -*- lexical-binding: t; -*-
 ;; Turn off mouse interface early in startup to avoid momentary display
-(if (fboundp 'menu-bar-mode) (menu-bar-mode 1))
+(if (fboundp 'menu-bar-mode) (menu-bar-mode -1))
 (if (fboundp 'tool-bar-mode) (tool-bar-mode -1))
 (if (fboundp 'scroll-bar-mode) (scroll-bar-mode -1))
+(setq inhibit-startup-screen t)
 
 ;; Color all language features
 (setq font-lock-maximum-decoration t)
@@ -23,13 +24,13 @@
 (tooltip-mode -1)
 
 ;; (split-window-horizontally)
-(load-theme '4coder)
+(load-theme 'default-black)
 
 ; Smooth scroll
 (setq scroll-step 3)
 
 ;; Good font
-(set-face-attribute 'default nil :font "Liberation Mono 14")
+(set-face-attribute 'default nil :font "Monaco 14")
 
 ;; Don't beep. Just blink the modeline on errors.
 (setq ring-bell-function (lambda ()

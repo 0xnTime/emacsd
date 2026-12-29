@@ -40,4 +40,7 @@
          ("C-c C-<"     . mc/mark-all-like-this)
          ("C-S-c C-S-c" . mc/edit-lines)))
 
+(global-set-key (kbd "<C-wheel-down>") 'text-scale-decrease)
+(global-set-key (kbd "<C-wheel-up>") 'text-scale-increase)
+
 (provide 'keybindings)
